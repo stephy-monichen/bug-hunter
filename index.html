@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bug Hunter</title>
+<meta name="claude:search" content="A Python escape room game with 50 levels of 5 rooms each. Fix buggy code to open doors, from basic printing up to classes, recursion and sorting. Animated rooms, hints, timer and level map.">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<main>
+<section id="map"><header class="title"><h6 id="greet">Hi coder</h6><h6>Fix bugs!</h6></header><div class="namebox"><p id="buddy" aria-live="polite"></p><input id="pin" maxlength="14" placeholder="Enter your name" aria-label="Your name" autocomplete="off"><button id="hello">Let’s go! 🚀</button></div>
+<div id="levels"></div><p id="badges" hidden></p>
+<nav hidden><button id="home">🏠<br>Home</button><button id="bdg">🏅<br>Badges</button><button id="snd"></button><button id="mus"></button></nav></section>
+<section id="game" hidden>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem"><h1 id="title"></h1><button id="back" style="margin:0 0 4px;flex:none">Back to rooms</button></div>
+<div class="hud"><span id="time"></span><span id="lives"></span><span id="score"></span></div>
+<progress id="bar" aria-label="Time left"></progress>
+<div class="scene" id="scene"><div class="deco" id="deco"></div><div class="floor"></div><div class="door" id="door"><div class="leaf" id="leaf"></div></div><div class="hero" id="hero"></div><div class="boss" id="boss" hidden>👾<meter id="hp" min="0" max="5" aria-label="Boss health"></meter></div><div class="bug">🐞</div></div>
+<div class="sheet"><span id="tag"></span><p id="task"></p><p id="want"></p><p id="say"></p>
+<div class="ed"><pre id="nums" aria-hidden="true"></pre><div class="stack"><pre id="hl" aria-hidden="true"></pre><textarea id="code" wrap="off" spellcheck="false" autocapitalize="off" aria-label="Python code"></textarea></div></div>
+<button id="hint">Hint (-20)</button><button id="reset">Retry room</button>
+<div>Power-ups (once per level): <button id="freeze">❄️ Freeze 20s</button><button id="life">❤️ Extra life</button><button id="radar">🔍 Bug radar</button></div>
+<p id="msg" aria-live="polite"></p><button id="run">▶ Run code</button></div>
+</section>
+</main>
+<div id="win" role="dialog" aria-label="Level cleared" hidden><div class="cup">🏆</div><h2 id="wtitle"></h2><p id="wtext"></p><div><button id="go">Next level</button><button id="wmap">All levels</button></div></div>
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+<script src="game-data.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
